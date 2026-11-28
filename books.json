@@ -6,30 +6,9 @@
     "冒险",
     "病娇"
   ],
-  "version": 6,
-  "updatedAt": "2026-11-18 19:46",
+  "version": 8,
+  "updatedAt": "2026-11-28 23:02",
   "items": [
-    {
-      "id": "book-0001",
-      "title": "班里的人气偶像黏上了一辈子不想工作的我1-8",
-      "summary": "高中生·志藤凛太郎志向成为家庭主夫。千层酥组合的领队——乙咲玲就在他的班上。\n两人一直以来毫无瓜葛。某一天，玲因为空腹倒在地上，凛太郎便亲手给她做了一顿饭……\n「我每个月给你三十万。我能每天来吃饭吗？」\n就这样，两人的半同居生活开始了。\n玲不请自来闯进独居公寓，凛太郎则是抓不住与她的距离。\n而玲又对凛太郎展现出了教室和舞台都不曾见过的、毫无防备的模样。\n与人气偶像同班同学美少女心痒难耐、心动不已的半同居恋爱故事就此开幕！",
-      "tags": [
-        "校园",
-        "后宫"
-      ],
-      "links": [
-        {
-          "platform": "quark",
-          "label": "",
-          "url": "https://pan.quark.cn/s/7299f7cbb406"
-        },
-        {
-          "platform": "baidu",
-          "label": "",
-          "url": "https://pan.baidu.com/s/1BBJC4OfJH9wSSQs05PZZTw?pwd=6666"
-        }
-      ]
-    },
     {
       "id": "book-0002",
       "title": "败犬女主太多了1-9卷",
@@ -38,66 +17,71 @@
       "links": [
         {
           "platform": "quark",
-          "label": "",
+          "label": "夸克网盘",
           "url": "https://pan.quark.cn/s/ea7b963458e4"
         },
         {
           "platform": "baidu",
-          "label": "",
+          "label": "百度网盘",
           "url": "https://pan.baidu.com/s/1bdmVBUgQgCJEKNAdGag6jw?pwd=6666"
+        },
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/ba556f132c3b"
         }
       ]
     },
     {
-      "id": "book-0003",
-      "title": "关于我转生变成史莱姆这档事1-23",
+      "id": "book-0007",
+      "title": "Re：从零开始的异世界生活1-46卷",
       "summary": "",
       "tags": [],
       "links": [
         {
           "platform": "quark",
-          "label": "",
-          "url": "https://pan.quark.cn/s/7349510e1ddc"
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/94ddb6d6299a"
         },
         {
           "platform": "baidu",
-          "label": "",
-          "url": "https://pan.baidu.com/s/12B8akeXd2b3djr6O83syAQ?pwd=6666"
+          "label": "百度网盘",
+          "url": "https://pan.baidu.com/s/1v9_8fjV9Sus9jgXp8jqneA?pwd=6666"
         }
       ]
     },
     {
-      "id": "book-0004",
-      "title": "(邻家天使)关于我在无意间被隔壁的天使变成废柴这件事1-13",
+      "id": "book-0008",
+      "title": "我的青春恋爱物语果然有问题1-14.5卷",
       "summary": "",
       "tags": [],
       "links": [
         {
           "platform": "quark",
-          "label": "",
-          "url": "https://pan.quark.cn/s/2f17bbfb2c0d"
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/e2e9286c92e5"
         },
         {
           "platform": "baidu",
-          "label": "",
-          "url": "https://pan.baidu.com/s/1DhnCXq0eNfcRkcc1qD-PgA?pwd=6666"
+          "label": "百度网盘",
+          "url": "https://pan.baidu.com/s/1XrW8g_Cb2JSBEGf1tn62DA?pwd=6666"
         }
       ]
     },
     {
       "id": "book-0005",
-      "title": "欢迎来到实力至上主义的教室1-27卷",
+      "title": "欢迎来到实力至上主义的教室1-28卷",
       "summary": "",
       "tags": [],
       "links": [
         {
           "platform": "quark",
-          "label": "",
+          "label": "夸克网盘",
           "url": "https://pan.quark.cn/s/08fe2eb9221f"
         },
         {
           "platform": "baidu",
-          "label": "",
+          "label": "百度网盘",
           "url": "https://pan.baidu.com/s/1arjevirXA96adq4IgrDSkw?pwd=6666"
         }
       ]
@@ -110,44 +94,8 @@
       "links": [
         {
           "platform": "quark",
-          "label": "",
+          "label": "夸克网盘",
           "url": "https://pan.quark.cn/s/a11a1406f4a5"
-        }
-      ]
-    },
-    {
-      "id": "book-0007",
-      "title": "Re：从零开始的异世界生活1-46",
-      "summary": "",
-      "tags": [],
-      "links": [
-        {
-          "platform": "quark",
-          "label": "",
-          "url": "https://pan.quark.cn/s/94ddb6d6299a"
-        },
-        {
-          "platform": "baidu",
-          "label": "",
-          "url": "https://pan.baidu.com/s/1v9_8fjV9Sus9jgXp8jqneA?pwd=6666"
-        }
-      ]
-    },
-    {
-      "id": "book-0008",
-      "title": "我的青春恋爱物语果然有问题1-14.5（果然我的青春恋爱喜剧搞错了）",
-      "summary": "",
-      "tags": [],
-      "links": [
-        {
-          "platform": "quark",
-          "label": "",
-          "url": "https://pan.quark.cn/s/e2e9286c92e5"
-        },
-        {
-          "platform": "baidu",
-          "label": "",
-          "url": "https://pan.baidu.com/s/1XrW8g_Cb2JSBEGf1tn62DA?pwd=6666"
         }
       ]
     },
@@ -159,142 +107,126 @@
       "links": [
         {
           "platform": "quark",
-          "label": "",
+          "label": "夸克网盘",
           "url": "https://pan.quark.cn/s/a673040b1082"
         }
       ]
     },
     {
-      "id": "book-0011",
-      "title": "我永远不会忘记，灿烂一瞬间的你1",
+      "id": "book-0004",
+      "title": "（邻家天使）关于我在无意间被隔壁的天使变成废柴这件事1-13卷",
       "summary": "",
       "tags": [],
       "links": [
         {
           "platform": "quark",
-          "label": "",
-          "url": "https://pan.quark.cn/s/66f55d4c283c"
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/2f17bbfb2c0d"
+        },
+        {
+          "platform": "baidu",
+          "label": "百度网盘",
+          "url": "https://pan.baidu.com/s/1DhnCXq0eNfcRkcc1qD-PgA?pwd=6666"
+        },
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/d0400cef7bdd"
         }
       ]
     },
     {
       "id": "book-0012",
-      "title": "无职转生1-26",
+      "title": "无职转生1-26卷",
       "summary": "",
       "tags": [],
       "links": [
         {
           "platform": "quark",
-          "label": "",
-          "url": "https://pan.quark.cn/s/29c4dbb60bf8"
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/e3f8ddb4eedd"
         },
         {
           "platform": "baidu",
-          "label": "",
+          "label": "百度网盘",
+          "url": "https://pan.baidu.com/s/1mZy-DQRymvGBuPYcf4AaVA?pwd=6666"
+        },
+        {
+          "platform": "baidu",
+          "label": "百度网盘",
           "url": "https://pan.baidu.com/s/11-Iq3mFZQfVdPQcV2zozVA?pwd=6666"
+        },
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/384f3b518a51"
+        }
+      ]
+    },
+    {
+      "id": "book-0003",
+      "title": "关于我转生变成史莱姆这档事1-23卷",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/7349510e1ddc"
+        },
+        {
+          "platform": "baidu",
+          "label": "百度网盘",
+          "url": "https://pan.baidu.com/s/12B8akeXd2b3djr6O83syAQ?pwd=6666"
+        }
+      ]
+    },
+    {
+      "id": "book-0011",
+      "title": "我永远不会忘记，灿烂一瞬间的你",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/66f55d4c283c"
         }
       ]
     },
     {
       "id": "book-0013",
-      "title": "想要成为影之实力者1-7",
+      "title": "想要成为影之实力者",
       "summary": "",
       "tags": [],
       "links": [
         {
           "platform": "quark",
-          "label": "",
+          "label": "夸克网盘",
           "url": "https://pan.quark.cn/s/88c8528e8fcb"
         },
         {
           "platform": "baidu",
-          "label": "",
+          "label": "百度网盘",
           "url": "https://pan.baidu.com/s/1LNAJbHDBknuk685DbgymBQ?pwd=6666"
         }
       ]
     },
     {
       "id": "book-0014",
-      "title": "义妹生活1-17卷",
+      "title": "义妹生活1-18卷",
       "summary": "",
       "tags": [],
       "links": [
         {
           "platform": "quark",
-          "label": "",
+          "label": "夸克网盘",
           "url": "https://pan.quark.cn/s/076226085277"
         },
         {
           "platform": "baidu",
-          "label": "",
+          "label": "百度网盘",
           "url": "https://pan.baidu.com/s/15XXznkdZCUq9JSq1ciysrA?pwd=6666"
-        }
-      ]
-    },
-    {
-      "id": "book-0015",
-      "title": "（药屋少女的呢喃）药师少女的独语1-16卷",
-      "summary": "",
-      "tags": [],
-      "links": [
-        {
-          "platform": "quark",
-          "label": "",
-          "url": "https://pan.quark.cn/s/457a082c9003"
-        },
-        {
-          "platform": "baidu",
-          "label": "",
-          "url": "https://pan.baidu.com/s/1xAwke9e07uK5yq91zGhaXg?pwd=6666"
-        }
-      ]
-    },
-    {
-      "id": "book-0016",
-      "title": "班上最可爱的辣妹成了我的投食对象这件事1-3",
-      "summary": "",
-      "tags": [],
-      "links": [
-        {
-          "platform": "quark",
-          "label": "",
-          "url": "https://pan.quark.cn/s/69eaf584e36e"
-        },
-        {
-          "platform": "baidu",
-          "label": "",
-          "url": "https://pan.baidu.com/s/1kZLCmE97eNCxCqIp5z4qew?pwd=6666"
-        }
-      ]
-    },
-    {
-      "id": "book-0017",
-      "title": "(周次)一周一次买同学的那些事1-9卷",
-      "summary": "",
-      "tags": [],
-      "links": [
-        {
-          "platform": "quark",
-          "label": "",
-          "url": "https://pan.quark.cn/s/0a5e253ec4ac"
-        },
-        {
-          "platform": "baidu",
-          "label": "",
-          "url": "https://pan.baidu.com/s/1Ivy3vMtPtJa6nv0GldtKIQ?pwd=6666"
-        }
-      ]
-    },
-    {
-      "id": "book-0018",
-      "title": "【完结】我被踢出勇者队伍而回到老家，但队员们竟然全都跟了过来1-5",
-      "summary": "",
-      "tags": [],
-      "links": [
-        {
-          "platform": "quark",
-          "label": "",
-          "url": "https://pan.quark.cn/s/5486b1a0eb9a"
         }
       ]
     },
@@ -306,7 +238,7 @@
       "links": [
         {
           "platform": "quark",
-          "label": "",
+          "label": "夸克网盘",
           "url": "https://pan.quark.cn/s/6b6c7b7122bf"
         }
       ]
@@ -319,469 +251,8 @@
       "links": [
         {
           "platform": "quark",
-          "label": "",
+          "label": "夸克网盘",
           "url": "https://pan.quark.cn/s/be2f8d1576b4"
-        }
-      ]
-    },
-    {
-      "id": "book-0024",
-      "title": "邻座的高岭之花似乎是我前世的妻子。今生好像也超喜欢我1卷",
-      "summary": "",
-      "tags": [],
-      "links": [
-        {
-          "platform": "quark",
-          "label": "",
-          "url": "https://pan.quark.cn/s/77ed947e688d"
-        }
-      ]
-    },
-    {
-      "id": "book-0025",
-      "title": "带着智慧型手机闯荡异世界1-31卷",
-      "summary": "",
-      "tags": [],
-      "links": [
-        {
-          "platform": "quark",
-          "label": "",
-          "url": "https://pan.quark.cn/s/74bc57e5ff52"
-        },
-        {
-          "platform": "baidu",
-          "label": "",
-          "url": "https://pan.baidu.com/s/17vXnb1a9pn3rMyWxYdBkgA?pwd=6666"
-        }
-      ]
-    },
-    {
-      "id": "book-0029",
-      "title": "灼眼的夏娜（全卷）",
-      "summary": "",
-      "tags": [],
-      "links": [
-        {
-          "platform": "quark",
-          "label": "",
-          "url": "https://pan.quark.cn/s/e672ec648e23"
-        },
-        {
-          "platform": "baidu",
-          "label": "",
-          "url": "https://pan.baidu.com/s/1vjIKzOCOT3clwpsC-XPQ6g?pwd=6666"
-        }
-      ]
-    },
-    {
-      "id": "book-0031",
-      "title": "【完结】男女之间存在纯友情吗1-13卷",
-      "summary": "",
-      "tags": [],
-      "links": [
-        {
-          "platform": "quark",
-          "label": "",
-          "url": "https://pan.quark.cn/s/afe94073adaf"
-        }
-      ]
-    },
-    {
-      "id": "book-0032",
-      "title": "明明有了这么可爱的未婚妻，还会喜欢别的女孩子1-3卷",
-      "summary": "",
-      "tags": [],
-      "links": [
-        {
-          "platform": "quark",
-          "label": "",
-          "url": "https://pan.quark.cn/s/fec130188b12"
-        }
-      ]
-    },
-    {
-      "id": "book-0033",
-      "title": "其实是继妹。～总觉得刚来的继弟很黏我1-8卷",
-      "summary": "",
-      "tags": [],
-      "links": [
-        {
-          "platform": "quark",
-          "label": "",
-          "url": "https://pan.quark.cn/s/32441dd4b212"
-        }
-      ]
-    },
-    {
-      "id": "book-0034",
-      "title": "与她友的不纯初恋1-3卷",
-      "summary": "",
-      "tags": [],
-      "links": [
-        {
-          "platform": "quark",
-          "label": "",
-          "url": "https://pan.quark.cn/s/533a661e593e"
-        }
-      ]
-    },
-    {
-      "id": "book-0035",
-      "title": "一点都不想相亲的我设下高门槛条件，结果同班同学成了婚约对象！？1-8卷",
-      "summary": "",
-      "tags": [],
-      "links": [
-        {
-          "platform": "quark",
-          "label": "",
-          "url": "https://pan.quark.cn/s/f75319b1ddeb"
-        }
-      ]
-    },
-    {
-      "id": "book-0036",
-      "title": "我的妹妹哪有这么可爱(我的妹妹不可能那么可爱)1-17卷",
-      "summary": "",
-      "tags": [],
-      "links": [
-        {
-          "platform": "quark",
-          "label": "",
-          "url": "https://pan.quark.cn/s/098252b94905"
-        }
-      ]
-    },
-    {
-      "id": "book-0037",
-      "title": "关于我帮助迷路小女孩后，隔壁的美少女留学生开始来家里玩这件事1-8卷",
-      "summary": "",
-      "tags": [],
-      "links": [
-        {
-          "platform": "quark",
-          "label": "",
-          "url": "https://pan.quark.cn/s/1aa1980890a3"
-        }
-      ]
-    },
-    {
-      "id": "book-0038",
-      "title": "贵族千金，只与我亲近1-6卷",
-      "summary": "",
-      "tags": [],
-      "links": [
-        {
-          "platform": "quark",
-          "label": "",
-          "url": "https://pan.quark.cn/s/1f733df76eae"
-        }
-      ]
-    },
-    {
-      "id": "book-0039",
-      "title": "乙女游戏世界对路人角色很不友好1-13卷",
-      "summary": "",
-      "tags": [],
-      "links": [
-        {
-          "platform": "quark",
-          "label": "",
-          "url": "https://pan.quark.cn/s/6bd4f7d273b2"
-        }
-      ]
-    },
-    {
-      "id": "book-0040",
-      "title": "所谓爱恋，无聊至极1-3卷",
-      "summary": "",
-      "tags": [],
-      "links": [
-        {
-          "platform": "quark",
-          "label": "",
-          "url": "https://pan.quark.cn/s/6da621dcb21d"
-        }
-      ]
-    },
-    {
-      "id": "book-0041",
-      "title": "与高冷的女神大人不可告人的秘密关系1-2卷",
-      "summary": "",
-      "tags": [],
-      "links": [
-        {
-          "platform": "quark",
-          "label": "",
-          "url": "https://pan.quark.cn/s/28bc9473ea21"
-        }
-      ]
-    },
-    {
-      "id": "book-0042",
-      "title": "转生成蜘蛛又怎样1-16",
-      "summary": "",
-      "tags": [],
-      "links": [
-        {
-          "platform": "quark",
-          "label": "",
-          "url": "https://pan.quark.cn/s/22a89b2395b6"
-        },
-        {
-          "platform": "baidu",
-          "label": "",
-          "url": "https://pan.baidu.com/s/1Y9Go66JwP2ymRsFrT3z7Wg?pwd=6666"
-        }
-      ]
-    },
-    {
-      "id": "book-0043",
-      "title": "时隔10年重逢，臭小鬼长成了清纯美少女JK1-7",
-      "summary": "",
-      "tags": [],
-      "links": [
-        {
-          "platform": "quark",
-          "label": "",
-          "url": "https://pan.quark.cn/s/e70bf6b1a26c"
-        }
-      ]
-    },
-    {
-      "id": "book-0044",
-      "title": "龙王的工作1-21",
-      "summary": "",
-      "tags": [],
-      "links": [
-        {
-          "platform": "quark",
-          "label": "",
-          "url": "https://pan.quark.cn/s/6b9336bca11a"
-        }
-      ]
-    },
-    {
-      "id": "book-0045",
-      "title": "我和班上第二可爱的女生成为朋友1-10",
-      "summary": "",
-      "tags": [],
-      "links": [
-        {
-          "platform": "quark",
-          "label": "",
-          "url": "https://pan.quark.cn/s/38b7999ef5ed"
-        },
-        {
-          "platform": "baidu",
-          "label": "",
-          "url": "https://pan.baidu.com/s/1yuIuJG-Ova_SH1E87Q_TcA?pwd=6666"
-        }
-      ]
-    },
-    {
-      "id": "book-0046",
-      "title": "朋友的妹妹只缠着我(朋友的妹妹只喜欢烦我)",
-      "summary": "",
-      "tags": [],
-      "links": [
-        {
-          "platform": "quark",
-          "label": "",
-          "url": "https://pan.quark.cn/s/7a775215264a"
-        }
-      ]
-    },
-    {
-      "id": "book-0049",
-      "title": "魔王学院的不适任者1-16卷",
-      "summary": "",
-      "tags": [],
-      "links": [
-        {
-          "platform": "quark",
-          "label": "",
-          "url": "https://pan.quark.cn/s/b3eb147b17cd"
-        }
-      ]
-    },
-    {
-      "id": "book-0050",
-      "title": "迫于形势，和拒绝无数告白的园神交往了",
-      "summary": "",
-      "tags": [],
-      "links": [
-        {
-          "platform": "quark",
-          "label": "",
-          "url": "https://pan.quark.cn/s/87e3241ca171"
-        }
-      ]
-    },
-    {
-      "id": "book-0051",
-      "title": "人生逆转 被劈腿，背负冤罪的我，被学园第一美少女亲近1-4",
-      "summary": "",
-      "tags": [],
-      "links": [
-        {
-          "platform": "quark",
-          "label": "",
-          "url": "https://pan.quark.cn/s/c9abd1ceb6e2"
-        }
-      ]
-    },
-    {
-      "id": "book-0052",
-      "title": "放学后,在家庭餐厅,和班上那个女孩1-2",
-      "summary": "",
-      "tags": [],
-      "links": [
-        {
-          "platform": "quark",
-          "label": "",
-          "url": "https://pan.quark.cn/s/bb75d76a5f42"
-        }
-      ]
-    },
-    {
-      "id": "book-0053",
-      "title": "为美好的世界献上祝福1-17（素晴）",
-      "summary": "",
-      "tags": [],
-      "links": [
-        {
-          "platform": "quark",
-          "label": "",
-          "url": "https://pan.quark.cn/s/eada673f917a"
-        },
-        {
-          "platform": "baidu",
-          "label": "",
-          "url": "https://pan.baidu.com/s/13PPY0hKQp7uwRgz4ejmN7A?pwd=6666"
-        }
-      ]
-    },
-    {
-      "id": "book-0054",
-      "title": "魔女之旅1-25",
-      "summary": "",
-      "tags": [],
-      "links": [
-        {
-          "platform": "quark",
-          "label": "",
-          "url": "https://pan.quark.cn/s/cab4c2f8b213"
-        },
-        {
-          "platform": "baidu",
-          "label": "",
-          "url": "https://pan.baidu.com/s/1iPkhSlL5ePD-2SJBqOOSuw?pwd=6666"
-        }
-      ]
-    },
-    {
-      "id": "book-0055",
-      "title": "平凡职业造就世界最强1-14",
-      "summary": "",
-      "tags": [],
-      "links": [
-        {
-          "platform": "quark",
-          "label": "",
-          "url": "https://pan.quark.cn/s/fde59b93926d"
-        }
-      ]
-    },
-    {
-      "id": "book-0059",
-      "title": "青春猪头少年不会梦到兔女郎学姐1-15卷",
-      "summary": "",
-      "tags": [],
-      "links": [
-        {
-          "platform": "quark",
-          "label": "",
-          "url": "https://pan.quark.cn/s/e5e36d8e94d0"
-        },
-        {
-          "platform": "baidu",
-          "label": "",
-          "url": "https://pan.baidu.com/s/1VB-7jP6WjqD1FTXdV89ysQ?pwd=6666"
-        }
-      ]
-    },
-    {
-      "id": "book-0061",
-      "title": "不时轻声地以俄语遮羞的邻座艾莉同学1-12卷",
-      "summary": "",
-      "tags": [],
-      "links": [
-        {
-          "platform": "quark",
-          "label": "",
-          "url": "https://pan.quark.cn/s/90adcd9124ac"
-        },
-        {
-          "platform": "baidu",
-          "label": "",
-          "url": "https://pan.baidu.com/s/1HsV_kEYGK2QKQEaTZxt6-w?pwd=6666"
-        }
-      ]
-    },
-    {
-      "id": "book-0067",
-      "title": "我们不可能成为恋人！绝对不行1-8卷",
-      "summary": "",
-      "tags": [],
-      "links": [
-        {
-          "platform": "quark",
-          "label": "",
-          "url": "https://pan.quark.cn/s/e94f6df292b8"
-        }
-      ]
-    },
-    {
-      "id": "book-0075",
-      "title": "雨森润奈的湿度很高1-3卷",
-      "summary": "",
-      "tags": [],
-      "links": [
-        {
-          "platform": "quark",
-          "label": "",
-          "url": "https://pan.quark.cn/s/6a585e78de95"
-        }
-      ]
-    },
-    {
-      "id": "book-0077",
-      "title": "86-不存在的战区1-14卷",
-      "summary": "",
-      "tags": [],
-      "links": [
-        {
-          "platform": "quark",
-          "label": "",
-          "url": "https://pan.quark.cn/s/be9c31918c8d"
-        }
-      ]
-    },
-    {
-      "id": "book-0082",
-      "title": "安达与岛村1-13卷",
-      "summary": "",
-      "tags": [],
-      "links": [
-        {
-          "platform": "quark",
-          "label": "",
-          "url": "https://pan.quark.cn/s/61d8a13c7cd6"
-        },
-        {
-          "platform": "baidu",
-          "label": "",
-          "url": "https://pan.baidu.com/s/1X_DaiTAo9yohB_xIyHZFJg?pwd=6666"
         }
       ]
     },
@@ -793,13 +264,198 @@
       "links": [
         {
           "platform": "quark",
-          "label": "",
+          "label": "夸克网盘",
           "url": "https://pan.quark.cn/s/4cd6d14541b3"
         },
         {
           "platform": "baidu",
-          "label": "",
+          "label": "百度网盘",
           "url": "https://pan.baidu.com/s/1gmEuAji38__RrdUQKUXRpQ?pwd=6666"
+        }
+      ]
+    },
+    {
+      "id": "book-0054",
+      "title": "魔女之旅1-25卷",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/cab4c2f8b213"
+        },
+        {
+          "platform": "baidu",
+          "label": "百度网盘",
+          "url": "https://pan.baidu.com/s/1iPkhSlL5ePD-2SJBqOOSuw?pwd=6666"
+        }
+      ]
+    },
+    {
+      "id": "book-0042",
+      "title": "转生成蜘蛛又怎样1-16卷",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/22a89b2395b6"
+        },
+        {
+          "platform": "baidu",
+          "label": "百度网盘",
+          "url": "https://pan.baidu.com/s/1Y9Go66JwP2ymRsFrT3z7Wg?pwd=6666"
+        },
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/8d67b2648820"
+        }
+      ]
+    },
+    {
+      "id": "book-0059",
+      "title": "青春猪头少年不会梦到兔女郎学姐1-15卷",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/e5e36d8e94d0"
+        },
+        {
+          "platform": "baidu",
+          "label": "百度网盘",
+          "url": "https://pan.baidu.com/s/1VB-7jP6WjqD1FTXdV89ysQ?pwd=6666"
+        },
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/33ad5c730729"
+        },
+        {
+          "platform": "xunlei",
+          "label": "迅雷网盘",
+          "url": "https://pan.xunlei.com/s/VOnMlC80RODisCHDF_uvmiPgA1?pwd=dzxm#"
+        }
+      ]
+    },
+    {
+      "id": "book-0061",
+      "title": "不时轻声地以俄语遮羞的邻座艾莉同学1-12卷",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/5d70bda17b67"
+        },
+        {
+          "platform": "baidu",
+          "label": "百度网盘",
+          "url": "https://pan.baidu.com/s/1HsV_kEYGK2QKQEaTZxt6-w?pwd=6666"
+        },
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/8947abfca2dd"
+        }
+      ]
+    },
+    {
+      "id": "book-0248",
+      "title": "路人女主的养成方法1-13卷 ＋番外",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/7bb9e33b2662"
+        },
+        {
+          "platform": "baidu",
+          "label": "百度网盘",
+          "url": "https://pan.baidu.com/s/13tPB3K-WxTC0z2CGRnQZTQ?pwd=6666"
+        }
+      ]
+    },
+    {
+      "id": "book-0182",
+      "title": "约会大作战1-22卷",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/01679788b8ac"
+        }
+      ]
+    },
+    {
+      "id": "book-0164",
+      "title": "东京喰种1-4",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/7a6431559650"
+        }
+      ]
+    },
+    {
+      "id": "book-0151",
+      "title": "（八目迷）春夏秋冬系列",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/f405958d9457"
+        },
+        {
+          "platform": "baidu",
+          "label": "百度网盘",
+          "url": "https://pan.baidu.com/s/1T4tRDN_33nn6GbUTDbcBMA?pwd=6666"
+        }
+      ]
+    },
+    {
+      "id": "book-0129",
+      "title": "我的朋友很少1-11卷",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/7433873a7325"
+        },
+        {
+          "platform": "baidu",
+          "label": "百度网盘",
+          "url": "https://pan.baidu.com/s/1qzwCF2KUDFae8UEKox7Hdw?pwd=6666"
+        }
+      ]
+    },
+    {
+      "id": "book-0107",
+      "title": "狼与香辛料1-24卷与狼与羊皮纸1-11卷",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/960a740e56cb"
         }
       ]
     },
@@ -811,163 +467,440 @@
       "links": [
         {
           "platform": "quark",
-          "label": "",
+          "label": "夸克网盘",
           "url": "https://pan.quark.cn/s/662bd1744982"
         }
       ]
     },
     {
-      "id": "book-0086",
-      "title": "魔法禁书目录创约12卷+旧约22卷+新约22卷",
+      "id": "book-0077",
+      "title": "86-不存在的战区1-14卷",
       "summary": "",
       "tags": [],
       "links": [
         {
           "platform": "quark",
-          "label": "",
-          "url": "https://pan.quark.cn/s/d8928a6272a0"
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/be9c31918c8d"
+        }
+      ]
+    },
+    {
+      "id": "book-0075",
+      "title": "雨森润奈的湿度很高1-4卷",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/da9b6325097f"
         },
         {
           "platform": "baidu",
-          "label": "",
-          "url": "https://pan.baidu.com/s/1OvN4s7L_v0Myf_FbmPz0lw?pwd=6666"
+          "label": "百度网盘",
+          "url": "https://pan.baidu.com/s/1FnPKEgxxzbUd353p1GE5FA?pwd=6666"
         }
       ]
     },
     {
-      "id": "book-0089",
-      "title": "男女比例1∶5的世界也能普通生活吗？1-6",
+      "id": "book-0067",
+      "title": "我们不可能成为恋人！绝对不行1-8卷",
       "summary": "",
       "tags": [],
       "links": [
         {
           "platform": "quark",
-          "label": "",
-          "url": "https://pan.quark.cn/s/7e1d0fa62ceb"
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/e94f6df292b8"
         }
       ]
     },
     {
-      "id": "book-0099",
-      "title": "落第骑士英雄谭1-19",
+      "id": "book-0055",
+      "title": "平凡职业造就世界最强1-14卷",
       "summary": "",
       "tags": [],
       "links": [
         {
           "platform": "quark",
-          "label": "",
-          "url": "https://pan.quark.cn/s/7e61a76ae83a"
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/fde59b93926d"
         }
       ]
     },
     {
-      "id": "book-0101",
-      "title": "银荆的告白1-5",
+      "id": "book-0053",
+      "title": "为美好的世界献上祝福1-17卷(素晴）",
       "summary": "",
       "tags": [],
       "links": [
         {
           "platform": "quark",
-          "label": "",
-          "url": "https://pan.quark.cn/s/37b7043db1e7"
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/eada673f917a"
         },
         {
           "platform": "baidu",
-          "label": "",
-          "url": "https://pan.baidu.com/s/1WY6yFmB3HHVlxV4hnlp9Xg?pwd=6666"
+          "label": "百度网盘",
+          "url": "https://pan.baidu.com/s/13PPY0hKQp7uwRgz4ejmN7A?pwd=6666"
         }
       ]
     },
     {
-      "id": "book-0102",
-      "title": "我心爱之人的妹妹1-3",
+      "id": "book-0051",
+      "title": "人生逆转 被劈腿，背负冤罪的我，被学园第一美少女亲近",
       "summary": "",
       "tags": [],
       "links": [
         {
           "platform": "quark",
-          "label": "",
-          "url": "https://pan.quark.cn/s/a1138054275e"
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/c9abd1ceb6e2"
+        }
+      ]
+    },
+    {
+      "id": "book-0049",
+      "title": "魔王学院的不适任者1-16卷",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/b3eb147b17cd"
+        }
+      ]
+    },
+    {
+      "id": "book-0045",
+      "title": "我和班上第二可爱的女生成为朋友1-10卷",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/38b7999ef5ed"
         },
         {
           "platform": "baidu",
-          "label": "",
-          "url": "https://pan.baidu.com/s/1x6U1AFWi1zheQWZS_po3cw?pwd=6666"
+          "label": "百度网盘",
+          "url": "https://pan.baidu.com/s/1yuIuJG-Ova_SH1E87Q_TcA?pwd=6666"
+        }
+      ]
+    },
+    {
+      "id": "book-0044",
+      "title": "龙王的工作1-21卷",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/e006581b55e3"
+        }
+      ]
+    },
+    {
+      "id": "book-0043",
+      "title": "时隔10年重逢，臭小鬼长成了清纯美少女JK1-6卷",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/e70bf6b1a26c"
+        }
+      ]
+    },
+    {
+      "id": "book-0041",
+      "title": "与高冷的女神大人不可告人的秘密关系1-2卷",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/28bc9473ea21"
+        }
+      ]
+    },
+    {
+      "id": "book-0192",
+      "title": "GAMERS电玩咖1-12卷",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/f5431e405577"
+        },
+        {
+          "platform": "baidu",
+          "label": "百度网盘",
+          "url": "https://pan.baidu.com/s/1wwvKID8ceDYDIhQjUBfkQQ?pwd=6666"
+        }
+      ]
+    },
+    {
+      "id": "book-0191",
+      "title": "关于捡来的女孩是迎来坏结局的女性向游戏女主角这件事1-3卷",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/fae70f0492f6"
+        }
+      ]
+    },
+    {
+      "id": "book-0175",
+      "title": "主角的青梅竹马，对我这个配角来势汹汹1-4卷",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/287306b6dd0f"
+        },
+        {
+          "platform": "baidu",
+          "label": "百度网盘",
+          "url": "https://pan.baidu.com/s/1_1HyfY-GD3cKhcAJG1t4rA?pwd=6666"
         }
       ]
     },
     {
       "id": "book-0103",
-      "title": "在地下城寻求邂逅是否搞错了什么(期待在地下城邂逅有错吗)1-21",
+      "title": "在地下城寻求邂逅是否搞错了什么（期待在地下城邂逅有错吗）1-21卷",
       "summary": "",
       "tags": [],
       "links": [
         {
           "platform": "quark",
-          "label": "",
+          "label": "夸克网盘",
           "url": "https://pan.quark.cn/s/b5b7bd276185"
         }
       ]
     },
     {
-      "id": "book-0106",
-      "title": "\"【曾是阴角的我再战青春】原本阴沉的我要向青春复仇，和那个天使般的女孩一起Re life 1-7(完结)\"",
+      "id": "book-0099",
+      "title": "落第骑士英雄谭1-19卷",
       "summary": "",
       "tags": [],
       "links": [
         {
           "platform": "quark",
-          "label": "",
-          "url": "https://pan.quark.cn/s/7a6111e3cf21"
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/7e61a76ae83a"
+        }
+      ]
+    },
+    {
+      "id": "book-0040",
+      "title": "所谓爱恋，无聊至极1-3卷",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/6da621dcb21d"
+        }
+      ]
+    },
+    {
+      "id": "book-0036",
+      "title": "我的妹妹哪有这么可爱（我的妹妹不可能这么可爱）1-17卷",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/098252b94905"
+        }
+      ]
+    },
+    {
+      "id": "book-0031",
+      "title": "男女之间存在纯友情吗1-13卷",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/afe94073adaf"
+        }
+      ]
+    },
+    {
+      "id": "book-0029",
+      "title": "灼眼的夏娜（全卷）",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/e672ec648e23"
         },
         {
           "platform": "baidu",
-          "label": "",
-          "url": "https://pan.baidu.com/s/1t1b6sws8e-z32LncBFgeag?pwd=6666"
+          "label": "百度网盘",
+          "url": "https://pan.baidu.com/s/1vjIKzOCOT3clwpsC-XPQ6g?pwd=6666"
         }
       ]
     },
     {
-      "id": "book-0107",
-      "title": "狼与香辛料1-24与狼与羊皮纸1-11",
+      "id": "book-0024",
+      "title": "邻座的高岭之花似乎是我前世的妻子。今生好像也超喜欢我1卷",
       "summary": "",
       "tags": [],
       "links": [
         {
           "platform": "quark",
-          "label": "",
-          "url": "https://pan.quark.cn/s/960a740e56cb"
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/77ed947e688d"
         }
       ]
     },
     {
-      "id": "book-0112",
-      "title": "被一群美少女英灵培育的我，成为人类王牌这件事1-2",
+      "id": "book-0015",
+      "title": "（药屋少女的呢喃）药屋少女的独语1-16卷",
       "summary": "",
       "tags": [],
       "links": [
         {
           "platform": "quark",
-          "label": "",
-          "url": "https://pan.quark.cn/s/7007dbfda123"
-        }
-      ]
-    },
-    {
-      "id": "book-0114",
-      "title": "妹妹人生1-2",
-      "summary": "",
-      "tags": [],
-      "links": [
-        {
-          "platform": "quark",
-          "label": "",
-          "url": "https://pan.quark.cn/s/e570f9b465d3"
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/457a082c9003"
         },
         {
           "platform": "baidu",
-          "label": "",
-          "url": "https://pan.baidu.com/s/1mpJ4Zt2WDY3RQnq9PwoliA?pwd=6666"
+          "label": "百度网盘",
+          "url": "https://pan.baidu.com/s/1xAwke9e07uK5yq91zGhaXg?pwd=6666"
+        }
+      ]
+    },
+    {
+      "id": "book-0025",
+      "title": "带着智慧型手机闯荡异世界1-31卷",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/74bc57e5ff52"
+        },
+        {
+          "platform": "baidu",
+          "label": "百度网盘",
+          "url": "https://pan.baidu.com/s/17vXnb1a9pn3rMyWxYdBkgA?pwd=6666"
+        }
+      ]
+    },
+    {
+      "id": "book-0018",
+      "title": "我被踢出勇者队伍而回到老家，但队员们竟然全都跟了过来1-5卷",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/5486b1a0eb9a"
+        }
+      ]
+    },
+    {
+      "id": "book-0017",
+      "title": "（周次）一周一次买同学的那些事1-9卷",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/0a5e253ec4ac"
+        },
+        {
+          "platform": "baidu",
+          "label": "百度网盘",
+          "url": "https://pan.baidu.com/s/1Ivy3vMtPtJa6nv0GldtKIQ?pwd=6666"
+        }
+      ]
+    },
+    {
+      "id": "book-0016",
+      "title": "班上最可爱的辣妹成了我的投食对象这件事1-3卷",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/69eaf584e36e"
+        },
+        {
+          "platform": "baidu",
+          "label": "百度网盘",
+          "url": "https://pan.baidu.com/s/1kZLCmE97eNCxCqIp5z4qew?pwd=6666"
+        }
+      ]
+    },
+    {
+      "id": "book-0001",
+      "title": "班里的人气偶像黏上了一辈子不想工作的我1-9卷",
+      "summary": "高中生·志藤凛太郎志向成为家庭主夫。千层酥组合的领队——乙咲玲就在他的班上。\n两人一直以来毫无瓜葛。某一天，玲因为空腹倒在地上，凛太郎便亲手给她做了一顿饭……\n「我每个月给你三十万。我能每天来吃饭吗？」\n就这样，两人的半同居生活开始了。\n玲不请自来闯进独居公寓，凛太郎则是抓不住与她的距离。\n而玲又对凛太郎展现出了教室和舞台都不曾见过的、毫无防备的模样。\n与人气偶像同班同学美少女心痒难耐、心动不已的半同居恋爱故事就此开幕！",
+      "tags": [
+        "校园",
+        "后宫"
+      ],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/7299f7cbb406"
+        },
+        {
+          "platform": "baidu",
+          "label": "百度网盘",
+          "url": "https://pan.baidu.com/s/1BBJC4OfJH9wSSQs05PZZTw?pwd=6666"
+        }
+      ]
+    },
+    {
+      "id": "book-0356",
+      "title": "魔法禁书目录旧约22卷＋新约22卷＋创约12卷",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/d8928a6272a0"
+        },
+        {
+          "platform": "baidu",
+          "label": "百度网盘",
+          "url": "https://pan.baidu.com/s/1OvN4s7L_v0Myf_FbmPz0lw?pwd=6666"
+        },
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/e63f716e202a"
         }
       ]
     },
@@ -979,265 +912,61 @@
       "links": [
         {
           "platform": "quark",
-          "label": "",
+          "label": "夸克网盘",
           "url": "https://pan.quark.cn/s/02c82782443c"
         },
         {
           "platform": "baidu",
-          "label": "",
+          "label": "百度网盘",
           "url": "https://pan.baidu.com/s/1kCDHbUhg9Av38ACU2z0FoQ?pwd=6666"
         }
       ]
     },
     {
-      "id": "book-0129",
-      "title": "我的朋友很少1-11",
+      "id": "book-0225",
+      "title": "我的初恋对象与人接吻了1-3卷",
       "summary": "",
       "tags": [],
       "links": [
         {
           "platform": "quark",
-          "label": "",
-          "url": "https://pan.quark.cn/s/7433873a7325"
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/2bb182a288f7"
         },
         {
           "platform": "baidu",
-          "label": "",
-          "url": "https://pan.baidu.com/s/1fI6ZgiimvFvqPh5GDixp7Q?pwd=6666"
+          "label": "百度网盘",
+          "url": "https://pan.baidu.com/s/1Mq90oY9Qj2ftAibkeiYj9w?pwd=6666"
         }
       ]
     },
     {
-      "id": "book-0133",
-      "title": "（催眠侠）打造梦幻后宫生活1-4",
+      "id": "book-0223",
+      "title": "对恋爱中的少女传达爱意，只需三十一字就足够1-2卷",
       "summary": "",
       "tags": [],
       "links": [
         {
           "platform": "quark",
-          "label": "",
-          "url": "https://pan.quark.cn/s/0366f57f5ecd"
-        }
-      ]
-    },
-    {
-      "id": "book-0135",
-      "title": "\"渣男义务论1-5卷转生到十八禁游戏世界的我成为人渣反派，无论如何都想凭借原作知识的力量当个路人\"",
-      "summary": "",
-      "tags": [],
-      "links": [
-        {
-          "platform": "quark",
-          "label": "",
-          "url": "https://pan.quark.cn/s/b1fa2852ef51"
-        }
-      ]
-    },
-    {
-      "id": "book-0145",
-      "title": "【完结】魔物娘的医生1-10",
-      "summary": "",
-      "tags": [],
-      "links": [
-        {
-          "platform": "quark",
-          "label": "",
-          "url": "https://pan.quark.cn/s/214123439794"
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/973b183451e2"
         },
         {
           "platform": "baidu",
-          "label": "",
-          "url": "https://pan.baidu.com/s/1oSiXM97No6BQbkXse9iFbw?pwd=6666"
-        }
-      ]
-    },
-    {
-      "id": "book-0151",
-      "title": "八目迷，春夏秋冬系列",
-      "summary": "",
-      "tags": [],
-      "links": [
-        {
-          "platform": "quark",
-          "label": "",
-          "url": "https://pan.quark.cn/s/f405958d9457"
-        },
-        {
-          "platform": "baidu",
-          "label": "",
-          "url": "https://pan.baidu.com/s/1T4tRDN_33nn6GbUTDbcBMA?pwd=6666"
-        }
-      ]
-    },
-    {
-      "id": "book-0157",
-      "title": "被称为孤高之华的英国美少女，成为义妹后一直笨拙地撒娇1-5",
-      "summary": "",
-      "tags": [],
-      "links": [
-        {
-          "platform": "quark",
-          "label": "",
-          "url": "https://pan.quark.cn/s/8927ffac7ad9"
-        }
-      ]
-    },
-    {
-      "id": "book-0160",
-      "title": "在异世界被萝莉溺爱是错误的吗1-2",
-      "summary": "",
-      "tags": [],
-      "links": [
-        {
-          "platform": "quark",
-          "label": "",
-          "url": "https://pan.quark.cn/s/bd286b3afc2f"
-        }
-      ]
-    },
-    {
-      "id": "book-0164",
-      "title": "【完结】东京喰种1-4",
-      "summary": "",
-      "tags": [],
-      "links": [
-        {
-          "platform": "quark",
-          "label": "",
-          "url": "https://pan.quark.cn/s/7a6431559650"
-        }
-      ]
-    },
-    {
-      "id": "book-0173",
-      "title": "弱角友崎同学1-11",
-      "summary": "",
-      "tags": [],
-      "links": [
-        {
-          "platform": "quark",
-          "label": "",
-          "url": "https://pan.quark.cn/s/ca0b55887c59"
-        },
-        {
-          "platform": "baidu",
-          "label": "",
-          "url": "https://pan.baidu.com/s/1PM4kjB2QbnzjPmstBw3Nrg?pwd=6666"
-        }
-      ]
-    },
-    {
-      "id": "book-0174",
-      "title": "妻子后，我重返大学时代了！1卷+web1-192话",
-      "summary": "",
-      "tags": [],
-      "links": [
-        {
-          "platform": "quark",
-          "label": "",
-          "url": "https://pan.quark.cn/s/b44558c77421"
-        }
-      ]
-    },
-    {
-      "id": "book-0175",
-      "title": "主角的青梅竹马，对我这个配角来势汹汹1-4",
-      "summary": "",
-      "tags": [],
-      "links": [
-        {
-          "platform": "quark",
-          "label": "",
-          "url": "https://pan.quark.cn/s/287306b6dd0f"
-        },
-        {
-          "platform": "baidu",
-          "label": "",
-          "url": "https://pan.baidu.com/s/1_1HyfY-GD3cKhcAJG1t4rA?pwd=6666"
-        }
-      ]
-    },
-    {
-      "id": "book-0180",
-      "title": "你又被杀了呢，侦探大人1-5",
-      "summary": "被杀了。果然又被杀了。\n追月朔也的父亲是个传说中的名侦探，但他自己则还是个半吊子的高中生侦探。今天他也一如往常地接受委托，意气风发地干些外遇调查或是寻猫之类的平凡工作，但不管到哪里总会莫名其妙被卷入杀人事件之中。而且「被害者」竟然是他自己！？ 朔也每次靠着特殊体质复活时，总会有优秀的助手莉莉忒雅用膝枕迎接他醒来。\n「你又被杀了呢，侦探大人。」\n「……看来是这样。」\n身为侦探，也身为被害者，朔也总是拼上性命解决一件又一件的疑难事件──！",
-      "tags": [
-        "冒险"
-      ],
-      "links": [
-        {
-          "platform": "quark",
-          "label": "",
-          "url": "https://pan.quark.cn/s/ed436df71dc6"
-        }
-      ]
-    },
-    {
-      "id": "book-0182",
-      "title": "【已完结】约会大作战1-22",
-      "summary": "",
-      "tags": [],
-      "links": [
-        {
-          "platform": "quark",
-          "label": "",
-          "url": "https://pan.quark.cn/s/01679788b8ac"
-        }
-      ]
-    },
-    {
-      "id": "book-0183",
-      "title": "我心里危险的东西",
-      "summary": "",
-      "tags": [],
-      "links": [
-        {
-          "platform": "quark",
-          "label": "",
-          "url": "https://pan.quark.cn/s/fa083230b468"
-        }
-      ]
-    },
-    {
-      "id": "book-0191",
-      "title": "关于捡来的女孩是迎来坏结局的女性向游戏女主角这件事1-3",
-      "summary": "",
-      "tags": [],
-      "links": [
-        {
-          "platform": "quark",
-          "label": "",
-          "url": "https://pan.quark.cn/s/fae70f0492f6"
-        }
-      ]
-    },
-    {
-      "id": "book-0192",
-      "title": "GAMERS电玩咖1-12",
-      "summary": "",
-      "tags": [],
-      "links": [
-        {
-          "platform": "quark",
-          "label": "",
-          "url": "https://pan.quark.cn/s/f5431e405577"
-        },
-        {
-          "platform": "baidu",
-          "label": "",
-          "url": "https://pan.baidu.com/s/1wwvKID8ceDYDIhQjUBfkQQ?pwd=6666"
+          "label": "百度网盘",
+          "url": "https://pan.baidu.com/s/1XNkRz4NNNzG9R50zuzm-Gg?pwd=6666"
         }
       ]
     },
     {
       "id": "book-0195",
-      "title": "从美国回来的青梅竹马烦人又可爱，今天也来逼我跳舞1-3",
+      "title": "从美国回来的青梅竹马烦人又可爱，今天也来逼我跳舞1-3卷",
       "summary": "",
       "tags": [],
       "links": [
         {
           "platform": "quark",
-          "label": "",
+          "label": "夸克网盘",
           "url": "https://pan.quark.cn/s/605c57da61ae"
         }
       ]
@@ -1250,198 +979,441 @@
       "links": [
         {
           "platform": "quark",
-          "label": "",
+          "label": "夸克网盘",
           "url": "https://pan.quark.cn/s/e6ec11fb9c0a"
         }
       ]
     },
     {
-      "id": "book-0223",
-      "title": "对恋爱中的少女传达爱意，只需三十一字就足够1-2",
+      "id": "book-0135",
+      "title": "渣男义务论1-5卷",
       "summary": "",
       "tags": [],
       "links": [
         {
           "platform": "quark",
-          "label": "",
-          "url": "https://pan.quark.cn/s/973b183451e2"
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/b1fa2852ef51"
+        }
+      ]
+    },
+    {
+      "id": "book-0133",
+      "title": "（催眠侠）打造梦幻后宫生活1-4",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/0366f57f5ecd"
+        }
+      ]
+    },
+    {
+      "id": "book-0112",
+      "title": "被一群美少女英灵培育的我，成为人类王牌这件事1-2卷",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/7007dbfda123"
+        }
+      ]
+    },
+    {
+      "id": "book-0357",
+      "title": "（曾是阴角的我再战青春）原本阴沉的我要向青春复仇，\n和那个天使般的女孩一起Re life（完结）",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/7a6111e3cf21"
         },
         {
           "platform": "baidu",
-          "label": "",
-          "url": "https://pan.baidu.com/s/1XNkRz4NNNzG9R50zuzm-Gg?pwd=6666"
+          "label": "百度网盘",
+          "url": "https://pan.baidu.com/s/1t1b6sws8e-z32LncBFgeag?pwd=6666"
         }
       ]
     },
     {
-      "id": "book-0225",
-      "title": "我的初恋对象与人接吻了1-3",
+      "id": "book-0102",
+      "title": "我心爱之人的妹妹1-3卷",
       "summary": "",
       "tags": [],
       "links": [
         {
           "platform": "quark",
-          "label": "",
-          "url": "https://pan.quark.cn/s/2bb182a288f7"
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/a1138054275e"
         },
         {
           "platform": "baidu",
-          "label": "",
-          "url": "https://pan.baidu.com/s/1Mq90oY9Qj2ftAibkeiYj9w?pwd=6666"
+          "label": "百度网盘",
+          "url": "https://pan.baidu.com/s/1x6U1AFWi1zheQWZS_po3cw?pwd=6666"
         }
       ]
     },
     {
-      "id": "book-0233",
-      "title": "凉宫春日物语1-12",
+      "id": "book-0089",
+      "title": "男女比例1∶5的世界也能普通生活吗？1-6卷",
       "summary": "",
       "tags": [],
       "links": [
         {
           "platform": "quark",
-          "label": "",
-          "url": "https://pan.quark.cn/s/d12f97ba5497"
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/7e1d0fa62ceb"
         }
       ]
     },
     {
-      "id": "book-0238",
-      "title": "超时空辉夜姬！",
+      "id": "book-0052",
+      "title": "放学后，在家庭餐厅，和班上那个女孩1-2卷",
       "summary": "",
       "tags": [],
       "links": [
         {
           "platform": "quark",
-          "label": "",
-          "url": "https://pan.quark.cn/s/d80185717e02"
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/bb75d76a5f42"
         }
       ]
     },
     {
-      "id": "book-0248",
-      "title": "【完结】路人女主的养成方法1-13+番外",
+      "id": "book-0046",
+      "title": "朋友的妹妹只缠着我（朋友的妹妹只喜欢烦我）",
       "summary": "",
       "tags": [],
       "links": [
         {
           "platform": "quark",
-          "label": "",
-          "url": "https://pan.quark.cn/s/7bb9e33b2662"
-        },
-        {
-          "platform": "baidu",
-          "label": "",
-          "url": "https://pan.baidu.com/s/13tPB3K-WxTC0z2CGRnQZTQ?pwd=6666"
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/7a775215264a"
         }
       ]
     },
     {
       "id": "book-0254",
-      "title": "青梅竹马绝对不会输的恋爱喜剧1-13",
+      "title": "青梅竹马绝对不会输的恋爱喜剧1-13卷",
       "summary": "",
       "tags": [],
       "links": [
         {
           "platform": "quark",
-          "label": "",
+          "label": "夸克网盘",
           "url": "https://pan.quark.cn/s/d772d49447bd"
         },
         {
           "platform": "baidu",
-          "label": "",
+          "label": "百度网盘",
           "url": "https://pan.baidu.com/s/1XO7CqqNhl0Zx-G6jFzHwKQ?pwd=6666"
         }
       ]
     },
     {
-      "id": "book-0268",
-      "title": "春夏秋冬代行者1-8",
+      "id": "book-0160",
+      "title": "在异世界被萝莉溺爱是错误的吗1-2",
       "summary": "",
       "tags": [],
       "links": [
         {
           "platform": "quark",
-          "label": "",
-          "url": "https://pan.quark.cn/s/066b977691fc"
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/bd286b3afc2f"
+        }
+      ]
+    },
+    {
+      "id": "book-0114",
+      "title": "妹妹人生1-2",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/e570f9b465d3"
         },
         {
           "platform": "baidu",
-          "label": "",
-          "url": "https://pan.baidu.com/s/1ALI4GQv5m_P6D9bUCnYyhw?pwd=6666"
+          "label": "百度网盘",
+          "url": "https://pan.baidu.com/s/1mpJ4Zt2WDY3RQnq9PwoliA?pwd=6666"
         }
       ]
     },
     {
-      "id": "book-0297",
-      "title": "复制品的我也会谈恋爱(复制品也要谈恋爱)1-6",
+      "id": "book-0358",
+      "title": "弱势角色友崎君1-11",
       "summary": "",
       "tags": [],
       "links": [
         {
           "platform": "quark",
-          "label": "",
-          "url": "https://pan.quark.cn/s/bcd6bf665964"
-        }
-      ]
-    },
-    {
-      "id": "book-0311",
-      "title": "【完结】班上最优秀的她，其实是我这个边缘人的女友1-2",
-      "summary": "",
-      "tags": [],
-      "links": [
-        {
-          "platform": "quark",
-          "label": "",
-          "url": "https://pan.quark.cn/s/be7f65c4daa9"
-        }
-      ]
-    },
-    {
-      "id": "book-0312",
-      "title": "【完结】与奔驰于透明之夜的你，谈一场看不见的恋爱1-2",
-      "summary": "",
-      "tags": [],
-      "links": [
-        {
-          "platform": "quark",
-          "label": "",
-          "url": "https://pan.quark.cn/s/95f7e65d4dde"
-        }
-      ]
-    },
-    {
-      "id": "book-0313",
-      "title": "【完结】我和班上最讨厌的女生结婚了1-10",
-      "summary": "",
-      "tags": [],
-      "links": [
-        {
-          "platform": "quark",
-          "label": "",
-          "url": "https://pan.quark.cn/s/3e4bcf4bae5e"
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/ca0b55887c59"
         },
         {
           "platform": "baidu",
-          "label": "",
-          "url": "https://pan.baidu.com/s/12nG15mQB5LI_Sum-Z2sy3g?pwd=6666"
+          "label": "百度网盘",
+          "url": "https://pan.baidu.com/s/1PM4kjB2QbnzjPmstBw3Nrg?pwd=6666"
+        }
+      ]
+    },
+    {
+      "id": "book-0101",
+      "title": "银荆的告白1-5",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/37b7043db1e7"
+        },
+        {
+          "platform": "baidu",
+          "label": "百度网盘",
+          "url": "https://pan.baidu.com/s/1WY6yFmB3HHVlxV4hnlp9Xg?pwd=6666"
+        }
+      ]
+    },
+    {
+      "id": "book-0359",
+      "title": "我独自升级",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/af3deadf787a"
+        },
+        {
+          "platform": "baidu",
+          "label": "百度网盘",
+          "url": "https://pan.baidu.com/s/13Zs82-NC-VgG9pXUJXt5XQ?pwd=6666"
+        },
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/05e3263508ed"
+        },
+        {
+          "platform": "xunlei",
+          "label": "迅雷网盘",
+          "url": "https://pan.xunlei.com/s/VOvXhO0_-VH8TJ2_evZFBXsSA1?pwd=245r#"
+        }
+      ]
+    },
+    {
+      "id": "book-0033",
+      "title": "其实是继妹。~ 总觉得刚来的继弟很粘我1-8卷",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/32441dd4b212"
+        }
+      ]
+    },
+    {
+      "id": "book-0032",
+      "title": "明明有了这么可爱的未婚妻，还会喜欢别的女孩子1-3卷",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/fec130188b12"
+        }
+      ]
+    },
+    {
+      "id": "book-0034",
+      "title": "与她友的不纯初恋1-3卷",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/533a661e593e"
+        }
+      ]
+    },
+    {
+      "id": "book-0035",
+      "title": "一点都不想相亲的我设下高门槛条件，结果同伴同学成了婚约对象！？1-8卷",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/f75319b1ddeb"
+        }
+      ]
+    },
+    {
+      "id": "book-0037",
+      "title": "关于我帮助迷路小女孩后，隔壁美少女留学生开始来家里玩这件事1-8卷",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/1aa1980890a3"
+        }
+      ]
+    },
+    {
+      "id": "book-0038",
+      "title": "贵族千金，只与我亲近1-6卷",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/1f733df76eae"
+        }
+      ]
+    },
+    {
+      "id": "book-0039",
+      "title": "乙女游戏世界对路人角色很不友好1-13卷",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/6bd4f7d273b2"
+        }
+      ]
+    },
+    {
+      "id": "book-0050",
+      "title": "迫于形势，和拒绝无数告白的园神交往了",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/87e3241ca171"
+        }
+      ]
+    },
+    {
+      "id": "book-0174",
+      "title": "妻子外遇后，我重返大学时代了！1卷+web1-192话",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/b44558c77421"
+        }
+      ]
+    },
+    {
+      "id": "book-0157",
+      "title": "被称为孤高之华的英国美少女，成为义妹后一直笨拙地撒娇1-5卷",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/8927ffac7ad9"
+        }
+      ]
+    },
+    {
+      "id": "book-0360",
+      "title": "无职转生1-26卷+蛇足3+番外合集",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/29c4dbb60bf8"
+        },
+        {
+          "platform": "baidu",
+          "label": "百度网盘",
+          "url": "https://pan.baidu.com/s/11-Iq3mFZQfVdPQcV2zozVA?pwd=6666"
+        }
+      ]
+    },
+    {
+      "id": "book-0361",
+      "title": "文学少女1-8卷",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/8c5437ab09eb"
+        },
+        {
+          "platform": "baidu",
+          "label": "百度网盘",
+          "url": "https://pan.baidu.com/s/1HV-z72HHXJspolFAQdVWHA?pwd=6666"
+        }
+      ]
+    },
+    {
+      "id": "book-0082",
+      "title": "安达与岛村1-13卷",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/61d8a13c7cd6"
+        },
+        {
+          "platform": "baidu",
+          "label": "百度网盘",
+          "url": "https://pan.baidu.com/s/1X_DaiTAo9yohB_xIyHZFJg?pwd=6666"
+        },
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/cd9dd3cb985f"
         }
       ]
     },
     {
       "id": "book-0334",
-      "title": "我答应把班上的优等生培养成“妹妹”。看来是想尽情撒娇。1-3",
+      "title": "我答应把班上的优等生培养成“妹妹”，看来是想尽情撒娇1-3卷",
       "summary": "",
       "tags": [],
       "links": [
         {
           "platform": "quark",
-          "label": "",
+          "label": "夸克网盘",
           "url": "https://pan.quark.cn/s/783e6e17a8c8"
         },
         {
           "platform": "baidu",
-          "label": "",
+          "label": "百度网盘",
           "url": "https://pan.baidu.com/s/1_41kG2sTWutYs1injvZxyg?pwd=6666"
         }
       ]
@@ -1454,13 +1426,103 @@
       "links": [
         {
           "platform": "quark",
-          "label": "",
+          "label": "夸克网盘",
           "url": "https://pan.quark.cn/s/2026e1d40086"
         },
         {
           "platform": "baidu",
-          "label": "",
+          "label": "百度网盘",
           "url": "https://pan.baidu.com/s/1v55XA8maHpmUdAPjC8gOxQ?pwd=6666"
+        }
+      ]
+    },
+    {
+      "id": "book-0313",
+      "title": "我和班上最讨厌的女生结婚了1-10卷",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/3e4bcf4bae5e"
+        },
+        {
+          "platform": "baidu",
+          "label": "百度网盘",
+          "url": "https://pan.baidu.com/s/12nG15mQB5LI_Sum-Z2sy3g?pwd=6666"
+        }
+      ]
+    },
+    {
+      "id": "book-0345",
+      "title": "三秋缒合集7部+一部短篇",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/51160028468b"
+        },
+        {
+          "platform": "baidu",
+          "label": "百度网盘",
+          "url": "https://pan.baidu.com/s/1vVFJ9gEbOpmIqz_iywIAiA?pwd=6666"
+        }
+      ]
+    },
+    {
+      "id": "book-0268",
+      "title": "春夏秋冬代行者1-8卷",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/066b977691fc"
+        },
+        {
+          "platform": "baidu",
+          "label": "百度网盘",
+          "url": "https://pan.baidu.com/s/1ALI4GQv5m_P6D9bUCnYyhw?pwd=6666"
+        }
+      ]
+    },
+    {
+      "id": "book-0145",
+      "title": "【完结】魔物娘的医生1-10卷",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/214123439794"
+        },
+        {
+          "platform": "baidu",
+          "label": "百度网盘",
+          "url": "https://pan.baidu.com/s/1oSiXM97No6BQbkXse9iFbw?pwd=6666"
+        }
+      ]
+    },
+    {
+      "id": "book-0355",
+      "title": "【完结】樱花庄的宠物女孩1-10.5卷",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/25214b273fe8"
+        },
+        {
+          "platform": "baidu",
+          "label": "百度网盘",
+          "url": "https://pan.baidu.com/s/1tsSBwragYkBWwbWUfBOZcA?pwd=6666"
         }
       ]
     },
@@ -1472,44 +1534,1494 @@
       "links": [
         {
           "platform": "quark",
-          "label": "",
+          "label": "夸克网盘",
           "url": "https://pan.quark.cn/s/01772cccac1f"
         }
       ]
     },
     {
-      "id": "book-0345",
-      "title": "三秋缒合集7部+1部短篇",
+      "id": "book-0183",
+      "title": "我心里危险的东西",
       "summary": "",
       "tags": [],
       "links": [
         {
           "platform": "quark",
-          "label": "",
-          "url": "https://pan.quark.cn/s/51160028468b"
-        },
-        {
-          "platform": "baidu",
-          "label": "",
-          "url": "https://pan.baidu.com/s/1vVFJ9gEbOpmIqz_iywIAiA?pwd=6666"
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/fa083230b468"
         }
       ]
     },
     {
-      "id": "book-0355",
-      "title": "【完结】樱花庄的宠物女孩1-10.5",
+      "id": "book-0233",
+      "title": "凉宫春日物语1-12",
       "summary": "",
       "tags": [],
       "links": [
         {
           "platform": "quark",
-          "label": "",
-          "url": "https://pan.quark.cn/s/25214b273fe8"
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/d12f97ba5497"
+        }
+      ]
+    },
+    {
+      "id": "book-0238",
+      "title": "超时空辉夜姬!",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/d80185717e02"
+        }
+      ]
+    },
+    {
+      "id": "book-0311",
+      "title": "【完结】班上最优秀的她，其实是我这个边缘人的女友1-2",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/be7f65c4daa9"
+        }
+      ]
+    },
+    {
+      "id": "book-0312",
+      "title": "【完结】与奔驰于透明之夜的你，谈一场看不见的恋爱1-2",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/95f7e65d4dde"
+        }
+      ]
+    },
+    {
+      "id": "book-0180",
+      "title": "你又被杀了呢，侦探大人1-7",
+      "summary": "被杀了。果然又被杀了。\n追月朔也的父亲是个传说中的名侦探，但他自己则还是个半吊子的高中生侦探。今天他也一如往常地接受委托，意气风发地干些外遇调查或是寻猫之类的平凡工作，但不管到哪里总会莫名其妙被卷入杀人事件之中。而且「被害者」竟然是他自己！？ 朔也每次靠着特殊体质复活时，总会有优秀的助手莉莉忒雅用膝枕迎接他醒来。\n「你又被杀了呢，侦探大人。」\n「……看来是这样。」\n身为侦探，也身为被害者，朔也总是拼上性命解决一件又一件的疑难事件──！",
+      "tags": [
+        "冒险"
+      ],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/ed436df71dc6"
+        }
+      ]
+    },
+    {
+      "id": "book-0297",
+      "title": "复制品的我也会谈恋爱1-6卷",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/bcd6bf665964"
+        }
+      ]
+    },
+    {
+      "id": "book-0362",
+      "title": "为游戏主角的人，但我绝不会干这种事1-4\n（转生为睡走情色游戏的男人，但我绝不会干这种事）",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/3493b12fb810"
+        }
+      ]
+    },
+    {
+      "id": "book-0363",
+      "title": "爆肝工程师的异世界狂想曲(异世界狂想曲)1-36卷",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/a47fa9fe2060"
+        }
+      ]
+    },
+    {
+      "id": "book-0364",
+      "title": "不正经的魔术讲师与禁忌教典小说1-24卷+日记1-11卷",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/50b9b004af94"
+        }
+      ]
+    },
+    {
+      "id": "book-0365",
+      "title": "成为阳光系的我专属的青春至上主义1-2卷",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/83e7f1a79cc8"
+        }
+      ]
+    },
+    {
+      "id": "book-0366",
+      "title": "被干架最强的辣妹拖着走的放学后生活1-3卷",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/60a4dd795ca3"
+        }
+      ]
+    },
+    {
+      "id": "book-0367",
+      "title": "公爵千金的家庭教师1-23卷",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/adef5315d92c"
+        }
+      ]
+    },
+    {
+      "id": "book-0368",
+      "title": "转生贵族靠着鉴定技能一飞冲天1-7卷",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/8d0d02ffdd30"
+        }
+      ]
+    },
+    {
+      "id": "book-0369",
+      "title": "虽然是公会的柜台小姐",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/61551029dfd3"
+        }
+      ]
+    },
+    {
+      "id": "book-0370",
+      "title": "突然有了未婚妻，没想到对方竟是闻名全校的『蛮横千金』，这该如何是好？1-5（带日文原版）",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/515e623c919e"
+        }
+      ]
+    },
+    {
+      "id": "book-0371",
+      "title": "能够率直说出喜欢的女生无双1-4",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/a18dfb814b86"
+        }
+      ]
+    },
+    {
+      "id": "book-0372",
+      "title": "直至魔女消逝1-3",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/17ab9acfc38a"
+        }
+      ]
+    },
+    {
+      "id": "book-0373",
+      "title": "战地归来的高志同学只想过平凡高中生活1-3",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/b77836d8667e"
+        }
+      ]
+    },
+    {
+      "id": "book-0374",
+      "title": "继母的拖油瓶是我的前女友1-13卷",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/5179ce37bce7"
+        }
+      ]
+    },
+    {
+      "id": "book-0375",
+      "title": "侦探已经死了1-14卷",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/0290647573bc"
+        }
+      ]
+    },
+    {
+      "id": "book-0376",
+      "title": "其实，我乃最强1-6卷",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/6d04180ce3e7"
+        }
+      ]
+    },
+    {
+      "id": "book-0377",
+      "title": "班上的辣妹不知为何与我的义妹关系变得要好起来了1-3卷",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/cab128812a35"
+        }
+      ]
+    },
+    {
+      "id": "book-0378",
+      "title": "末日时在做什么？有没有空？可以来拯救吗？1-5卷（三问与两问）",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/b0dfca11f5c9"
+        }
+      ]
+    },
+    {
+      "id": "book-0379",
+      "title": "水属性的魔法师1-13卷",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/145c3f7815ee"
+        }
+      ]
+    },
+    {
+      "id": "book-0380",
+      "title": "你与我最后的战场，亦或是世界起始的圣战1-16卷",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/8b5ba6eddddc"
+        }
+      ]
+    },
+    {
+      "id": "book-0381",
+      "title": "沉默魔女的秘密1-13卷",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/7d56b866d2e9"
         },
         {
           "platform": "baidu",
-          "label": "",
-          "url": "https://pan.baidu.com/s/1tsSBwragYkBWwbWUfBOZcA?pwd=6666"
+          "label": "百度网盘",
+          "url": "https://pan.baidu.com/s/1YVAr2uGRcTxWGLCceVABSw?pwd=6666"
+        }
+      ]
+    },
+    {
+      "id": "book-0382",
+      "title": "学战都市1-17+1-6番外",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/5c798aaa5b23"
+        }
+      ]
+    },
+    {
+      "id": "book-0383",
+      "title": "我依然心系于你1-2卷",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/2b439896056b"
+        }
+      ]
+    },
+    {
+      "id": "book-0384",
+      "title": "电波女与青春男1-8卷+SF(已完结)",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/7766804dbe5e"
+        }
+      ]
+    },
+    {
+      "id": "book-0385",
+      "title": "欢迎光临流放者食堂1-2卷",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/f5d7032a76bc"
+        }
+      ]
+    },
+    {
+      "id": "book-0386",
+      "title": "我想吃掉你的胰脏",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/a4e843812775"
+        }
+      ]
+    },
+    {
+      "id": "book-0387",
+      "title": "爱依赖的她，成天泡在我房里1-2卷",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/558d2cef4b74"
+        }
+      ]
+    },
+    {
+      "id": "book-0388",
+      "title": "香格里拉・边境～粪作猎手挑战神作～ web版1-939话",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/f0be0561aa83"
+        }
+      ]
+    },
+    {
+      "id": "book-0389",
+      "title": "明日，裸足前来1-5卷",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/18e08b897cf0"
+        }
+      ]
+    },
+    {
+      "id": "book-0390",
+      "title": "谁杀了勇者1-4卷",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/212c732830c9"
+        }
+      ]
+    },
+    {
+      "id": "book-0391",
+      "title": "获得超弱技能「地图化」的少年跟最强队伍一起挑战迷宫1-8卷",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/574430b18589"
+        }
+      ]
+    },
+    {
+      "id": "book-0392",
+      "title": "转生成女性向游戏只有毁灭END的坏人大小姐(转生恶役只好拔除破灭旗标)1-15卷",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/cf73c99fd0ac"
+        }
+      ]
+    },
+    {
+      "id": "book-0086",
+      "title": "魔法禁书目录创约12卷+旧约22卷+新约22卷",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/c8ce6d10fca9"
+        }
+      ]
+    },
+    {
+      "id": "book-0393",
+      "title": "天使只喝碳酸饮料1-4",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/b6f7ad9668b7"
+        }
+      ]
+    },
+    {
+      "id": "book-0394",
+      "title": "兼职家事服务的我，意外被校园第一美少女全家人所喜爱1-6",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/a644c42867b5"
+        }
+      ]
+    },
+    {
+      "id": "book-0395",
+      "title": "靠死亡游戏混饭吃1-10",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/4cd8b381f72e"
+        }
+      ]
+    },
+    {
+      "id": "book-0396",
+      "title": "（百合侠）在男性禁止的游戏世界里，我唯一该做的事情1-10",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/8a6d2dda5f3d"
+        }
+      ]
+    },
+    {
+      "id": "book-0397",
+      "title": "辣妹因为惩罚游戏才向我这个边缘人告白1-14",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/54f16c510850"
+        }
+      ]
+    },
+    {
+      "id": "book-0398",
+      "title": "这里是终末停滞委员会1-6",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/a48a7964bc9a"
+        }
+      ]
+    },
+    {
+      "id": "book-0399",
+      "title": "月光下的异世界之旅1-20",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/0351d6e344f8"
+        }
+      ]
+    },
+    {
+      "id": "book-0400",
+      "title": "谁才是我的百合呢！1",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/c9b1cc3792c9"
+        }
+      ]
+    },
+    {
+      "id": "book-0401",
+      "title": "（迷生教）人妻教师被班里的女高中生迷的神魂颠倒的故事1-3",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/2dc66a3e3794"
+        },
+        {
+          "platform": "baidu",
+          "label": "百度网盘",
+          "url": "https://pan.baidu.com/s/1q2JSDOLh0Ye7kEWEUBi7DQ?pwd=6666"
+        }
+      ]
+    },
+    {
+      "id": "book-0402",
+      "title": "我和天才女演员青梅竹马，要在萤幕上挑战接吻镜头了1-2",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/706cd19a6417"
+        }
+      ]
+    },
+    {
+      "id": "book-0403",
+      "title": "刀剑神域1-28",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/aa9fcd66507e"
+        },
+        {
+          "platform": "baidu",
+          "label": "百度网盘",
+          "url": "https://pan.baidu.com/s/1tR0sXXiYiAXAIKXZSo9khQ?pwd=6666"
+        }
+      ]
+    },
+    {
+      "id": "book-0404",
+      "title": "【完结】转生王女与天才千金的魔法革命1-13",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/952f832318eb"
+        }
+      ]
+    },
+    {
+      "id": "book-0405",
+      "title": "[百日百合]将放言说女生之间不可能的女孩子，在百日之内彻底攻陷的百合故事1-8",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/f4149336d704"
+        }
+      ]
+    },
+    {
+      "id": "book-0406",
+      "title": "为何我总是成为S级美女们的话题1-5",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/577a10713ecf"
+        },
+        {
+          "platform": "baidu",
+          "label": "百度网盘",
+          "url": "https://pan.baidu.com/s/1byIXS619IJsOXiwfabWmMA?pwd=6666"
+        }
+      ]
+    },
+    {
+      "id": "book-0407",
+      "title": "我还是第一次与纯情的女友同居1",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/1cdbf83b3f8d"
+        }
+      ]
+    },
+    {
+      "id": "book-0408",
+      "title": "终将成为你 关于佐伯沙弥香1-3",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/40b948e50317"
+        }
+      ]
+    },
+    {
+      "id": "book-0409",
+      "title": "世界顶尖的暗杀者转生为异世界贵族1-8",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/fffa0f98f874"
+        }
+      ]
+    },
+    {
+      "id": "book-0410",
+      "title": "造成我心理阴影的女生们今天也不时偷看我，只可惜为时已晚1-5",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/dea9737b5d26"
+        }
+      ]
+    },
+    {
+      "id": "book-0411",
+      "title": "重回青春时代，与孤独的她共度盛夏时光1-2",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/1460934c2c0c"
+        }
+      ]
+    },
+    {
+      "id": "book-0412",
+      "title": "谎言游戏(Liar·Liar)1-15",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/01954700dd94"
+        }
+      ]
+    },
+    {
+      "id": "book-0413",
+      "title": "异世界默示录麦诺格拉1-8",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/7e5c4b2a88f7"
+        }
+      ]
+    },
+    {
+      "id": "book-0414",
+      "title": "被神捡到的男人1-9",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/8764f787d33c"
+        }
+      ]
+    },
+    {
+      "id": "book-0415",
+      "title": "二号的我与最棒的她1-2",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/69cfdd05fb6b"
+        }
+      ]
+    },
+    {
+      "id": "book-0416",
+      "title": "朋友以上，未满的女友们1",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/782f406f04be"
+        }
+      ]
+    },
+    {
+      "id": "book-0417",
+      "title": "声之形（全2册）",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/596d9eeba0b2"
+        }
+      ]
+    },
+    {
+      "id": "book-0418",
+      "title": "把喜欢的女孩变成女仆后1-4",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/937a527f31fb"
+        }
+      ]
+    },
+    {
+      "id": "book-0419",
+      "title": "直到与约定永远做朋友的女性朋友不再是朋友1-3(完结)",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/7315a5e98657"
+        }
+      ]
+    },
+    {
+      "id": "book-0420",
+      "title": "贤者大叔的异世界生活日记1-18",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/c5d0f9f76fc1"
+        }
+      ]
+    },
+    {
+      "id": "book-0421",
+      "title": "有谁规定了现实中不能有恋爱喜剧的1-6",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/e96f3fc31727"
+        }
+      ]
+    },
+    {
+      "id": "book-0422",
+      "title": "关于被百合夹在中间的我，顺势脚踏两只船这件事1-5",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/35294a2746f7"
+        }
+      ]
+    },
+    {
+      "id": "book-0423",
+      "title": "靠废柴技能【状态异常】成为最强的我将蹂躏一切1-13",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/7c14ff4fab1e"
+        },
+        {
+          "platform": "baidu",
+          "label": "百度网盘",
+          "url": "https://pan.baidu.com/s/1whSOr23gh1RfNXDRGbqqHQ?pwd=6666"
+        }
+      ]
+    },
+    {
+      "id": "book-0424",
+      "title": "在异世界获得超强能力的我，在现实世界照样无敌1-19+GIRLS SIDE1-5",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/9e74e1cefef0"
+        }
+      ]
+    },
+    {
+      "id": "book-0425",
+      "title": "【完结】秒杀外挂太强了1-14",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/8da270847d8e"
+        },
+        {
+          "platform": "baidu",
+          "label": "百度网盘",
+          "url": "https://pan.baidu.com/s/1MKguqHquuApFObBXJEjbZw?pwd=6666"
+        }
+      ]
+    },
+    {
+      "id": "book-0426",
+      "title": "我不是说了能力要平均值么web1-709话",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/06c9700db71f"
+        }
+      ]
+    },
+    {
+      "id": "book-0427",
+      "title": "奇世界大纵走～救援者尤里的迷界手帐1-2",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/c0a04bb6019b"
+        }
+      ]
+    },
+    {
+      "id": "book-0428",
+      "title": "【完结】绝对不愿工作的地下城主想要一直睡懒觉1-17",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/9e2f0881694d"
+        },
+        {
+          "platform": "baidu",
+          "label": "百度网盘",
+          "url": "https://pan.baidu.com/s/17SUKICafEulhKAo9Xu5LlQ?pwd=6666"
+        }
+      ]
+    },
+    {
+      "id": "book-0429",
+      "title": "魔法科高中的劣等生1-32",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/379b7f369ce8"
+        }
+      ]
+    },
+    {
+      "id": "book-0430",
+      "title": "史上最强兽人1-5",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/3c801220fdc3"
+        },
+        {
+          "platform": "baidu",
+          "label": "百度网盘",
+          "url": "https://pan.baidu.com/s/181xFZgAH9V2al8SVJQGYTA?pwd=6666"
+        }
+      ]
+    },
+    {
+      "id": "book-0431",
+      "title": "怕痛的我，把防御力点满就对了1-18",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/3c801220fdc3"
+        },
+        {
+          "platform": "baidu",
+          "label": "百度网盘",
+          "url": "https://pan.baidu.com/s/1phw4pz-8doUjvE05jJf6-g?pwd=6666"
+        }
+      ]
+    },
+    {
+      "id": "book-0432",
+      "title": "【完结】说好我不在便安好的家庭崩溃了，于是我拐走了义妹1-2卷+134话web",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/7c52bc5310b3"
+        }
+      ]
+    },
+    {
+      "id": "book-0433",
+      "title": "在交友软体上与前任重逢了1-4",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/c1929f9b5ff6"
+        }
+      ]
+    },
+    {
+      "id": "book-0434",
+      "title": "【完结】毫无长处的我拼死救下美女双胞胎后，竟被这对病娇姐妹疯狂缠上的那档事1卷+116话web",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/39c80f6ffc8e"
+        }
+      ]
+    },
+    {
+      "id": "book-0435",
+      "title": "【完结】（你也能当女主角吗）你的老师也能当女主角吗1-3",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/31da2dbeee0f"
+        }
+      ]
+    },
+    {
+      "id": "book-0436",
+      "title": "黑暗中的恋爱喜剧1-2",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/dac257d5dd25"
+        }
+      ]
+    },
+    {
+      "id": "book-0437",
+      "title": "通往夏天的隧道，再见的出口",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/f405958d9457"
+        },
+        {
+          "platform": "baidu",
+          "label": "百度网盘",
+          "url": "https://pan.baidu.com/s/1T4tRDN_33nn6GbUTDbcBMA?pwd=6666"
+        }
+      ]
+    },
+    {
+      "id": "book-0438",
+      "title": "在昨日的春天等待你",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/f405958d9457"
+        },
+        {
+          "platform": "baidu",
+          "label": "百度网盘",
+          "url": "https://pan.baidu.com/s/1T4tRDN_33nn6GbUTDbcBMA?pwd=6666"
+        }
+      ]
+    },
+    {
+      "id": "book-0439",
+      "title": "琥珀之秋，0秒之旅",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/f405958d9457"
+        },
+        {
+          "platform": "baidu",
+          "label": "百度网盘",
+          "url": "https://pan.baidu.com/s/1T4tRDN_33nn6GbUTDbcBMA?pwd=6666"
+        }
+      ]
+    },
+    {
+      "id": "book-0440",
+      "title": "无止尽的冬天，毁坏的梦之国",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/f405958d9457"
+        },
+        {
+          "platform": "baidu",
+          "label": "百度网盘",
+          "url": "https://pan.baidu.com/s/1T4tRDN_33nn6GbUTDbcBMA?pwd=6666"
+        }
+      ]
+    },
+    {
+      "id": "book-0441",
+      "title": "玩乐关系1-4",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/703bd9290276"
+        },
+        {
+          "platform": "baidu",
+          "label": "百度网盘",
+          "url": "https://pan.baidu.com/s/18loEibZ19dQWoH1b23nriQ?pwd=6666"
+        }
+      ]
+    },
+    {
+      "id": "book-0442",
+      "title": "谎言蜜唇遇爱瓦解1-2",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/d7f1e59abc3b"
+        }
+      ]
+    },
+    {
+      "id": "book-0443",
+      "title": "请别来管我，不知为何她想改变孤狼这没救的高中生活1-4",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/49d9f9c1b0ca"
+        }
+      ]
+    },
+    {
+      "id": "book-0444",
+      "title": "[完结]如果有妹妹就好了1-14",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/91d067d181ae"
+        }
+      ]
+    },
+    {
+      "id": "book-0445",
+      "title": "关注冰结大小姐的话，被特别特别溺爱的事1-3",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/fadd5870f1eb"
+        }
+      ]
+    },
+    {
+      "id": "book-0446",
+      "title": "(无限扭蛋)差点在迷宫深处被信任的伙伴杀掉1-15",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/36feb7513490"
+        }
+      ]
+    },
+    {
+      "id": "book-0447",
+      "title": "回答我吧！关于学长的100个问题1-2卷+web完结",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/cc54dacf0338"
+        }
+      ]
+    },
+    {
+      "id": "book-0448",
+      "title": "东京暗鸦1-16",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/e3e4f73ea00d"
+        }
+      ]
+    },
+    {
+      "id": "book-0449",
+      "title": "叹息的亡灵想引退1-14",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/e9706e5ea0dc"
+        }
+      ]
+    },
+    {
+      "id": "book-0450",
+      "title": "极致软弱千金小姐，不小心答应了精明未婚夫的赌局1-7",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/6006e316c335"
+        }
+      ]
+    },
+    {
+      "id": "book-0451",
+      "title": "【完结】妹妹是不能当女友的，可是……(明明妹妹是不能做女友的)1-5",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/b4be0feef0c8"
+        }
+      ]
+    },
+    {
+      "id": "book-0452",
+      "title": "虽然不太清楚不过我好像转生到异世界了1-5",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/58eab9dd5092"
+        }
+      ]
+    },
+    {
+      "id": "book-0453",
+      "title": "这段恋情，你爱吗？优等生白姬每天都和问题儿童的我接吻1-2",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/7f7623a45663"
+        }
+      ]
+    },
+    {
+      "id": "book-0454",
+      "title": "被流浪猫亲近，不知不觉就成了它的饲主1",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/05352551729a"
+        }
+      ]
+    },
+    {
+      "id": "book-0455",
+      "title": "恋爱寄生虫",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/b971984390e5"
+        }
+      ]
+    },
+    {
+      "id": "book-0456",
+      "title": "【完结】被学生胁迫这事儿是犯罪吗？1-8",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/b4d0c2c4bc8e"
+        }
+      ]
+    },
+    {
+      "id": "book-0457",
+      "title": "乱马全系列",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/c6981667ccb6"
+        }
+      ]
+    },
+    {
+      "id": "book-0458",
+      "title": "三秋缒小说合集",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/8ac9251eb644"
+        }
+      ]
+    },
+    {
+      "id": "book-0459",
+      "title": "葬送的芙莉莲全系列",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/117a99378020"
+        },
+        {
+          "platform": "xunlei",
+          "label": "迅雷网盘",
+          "url": "https://pan.xunlei.com/s/VOn_dT4vBrA19KqM3AQsidjvA1?pwd=pnn5#"
+        }
+      ]
+    },
+    {
+      "id": "book-0460",
+      "title": "鬼灭之刃系列",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/e4f9f398cd3a"
+        },
+        {
+          "platform": "xunlei",
+          "label": "迅雷网盘",
+          "url": "https://pan.xunlei.com/s/VOn_eWoH4FORI6A4_3tacVsRA1?pwd=mgg6#"
+        }
+      ]
+    },
+    {
+      "id": "book-0461",
+      "title": "碧蓝之海全系列",
+      "summary": "",
+      "tags": [],
+      "links": [
+        {
+          "platform": "quark",
+          "label": "夸克网盘",
+          "url": "https://pan.quark.cn/s/462b3c69a591"
         }
       ]
     }
